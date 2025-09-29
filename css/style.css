@@ -1,0 +1,650 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    font-family: arvo;
+}
+
+.layout {
+    display: grid;
+    grid-template-areas:
+        "mobile mobile mobile mobile mobile mobile words words words words words words"
+        "keyboard keyboard keyboard old old old old old old icloud icloud icloud"
+        "games games games laptop laptop laptop laptop laptop laptop icloud icloud icloud"
+        "twitter twitter twitter popular popular popular tv tv tv tv tv tv";
+}
+
+.mobile {
+    grid-area: mobile;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.mobile-content p {
+    font-family: Montserrat,
+        sans-serif;
+    font-weight: 700;
+    Color: rgb(159, 163, 167);
+    font-size: 12px;
+    line-height: 20px;
+}
+
+.mobile-content p.sm {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 400;
+    Color: rgb(159, 163, 167);
+    font-size: 14px;
+    line-height: 26px;
+}
+
+.mobile-content h3 {
+    font-weight: 400;
+    Color: rgb(51, 51, 51);
+    font-size: 22px;
+    line-height: 32px;
+}
+
+.mobile-content {
+    padding: 0 50px;
+    width: 40%;
+}
+
+.div-img {
+    width: 35%;
+}
+
+.words-content {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.words-content div {
+    font-family: Montserrat,
+        sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    Color: rgb(159, 163, 167);
+    font-size: 12px;
+    line-height: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.words-content h1 {
+    font-family: Arvo,
+        sans-serif;
+    font-weight: 400;
+    Color: rgb(51, 51, 51);
+    font-size: 48px;
+    line-height: 60px;
+    width: 70%;
+    text-align: center;
+}
+
+.words-content a {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 400;
+    Color: rgb(39, 185, 194);
+    font-size: 14px;
+    line-height: 26px;
+    text-decoration: underline;
+    width: 100%;
+    text-align: center;
+}
+
+.words {
+    background-color: rgb(247, 248, 249);
+    grid-area: words;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.keyboard {
+    background-color: rgb(240, 86, 56);
+    grid-area: keyboard;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.keyboard .key-image {
+    width: 80%;
+}
+
+.keyboard h3 {
+    font-weight: 700;
+    Color: rgb(255, 251, 251);
+    font-size: 22px;
+    line-height: 32px;
+    width: 50%;
+    text-align: center;
+}
+
+.keyboard a {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 700;
+    Color: rgb(255, 200, 10);
+    font-size: 12px;
+    line-height: 26px;
+    width: 100%;
+    text-align: center;
+}
+
+.old {
+    grid-area: old;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* padding: 68px 20px 0px 20px; */
+    /* width: 500px; */
+
+}
+
+.div-1 div {
+    font-family: Montserrat,
+        sans-serif;
+    font-weight: 700;
+    Color: rgb(159, 163, 167);
+    font-size: 12px;
+    line-height: 20px;
+    width: 100%;
+    /* text-align: center; */
+    position: relative;
+    top: 20px;
+    left: 75px;
+}
+
+.div-1 h3 {
+    font-weight: 400;
+    Color: rgb(51, 51, 51);
+    font-size: 22px;
+    line-height: 32px;
+    width: 55%;
+}
+
+.div-1-img img {
+    /* background-color: aqua; */
+    position: relative;
+    right: 210px;
+    bottom: 14.5px;
+}
+
+.old .div-1 {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    justify-items: center;
+    width: 75%;
+}
+
+.div-2 {
+    width: 65%;
+    position: relative;
+    bottom: 30px;
+}
+
+.div-2 p {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 400;
+    Color: rgb(159, 163, 167);
+    font-size: 14px;
+    line-height: 26px;
+    width: 80%;
+}
+
+.div-2 a {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 700;
+    Color: rgb(39, 185, 194);
+    font-size: 12px;
+    line-height: 26px;
+}
+
+/*
+.old .div-1 p{
+    width: 100%;
+}
+.old .div-2{
+width: 50%;
+} */
+
+.icloud {
+    background-color: rgb(143, 118, 188);
+    grid-area: icloud;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    /* justify-items: center; */
+    /* width: 100%; */
+
+}
+
+.icloud div {
+    font-family:
+        "Open Sans", sans-serif;
+
+    font-weight:
+        400;
+    Color:
+        rgb(255, 255, 255);
+    font-size:
+        14px;
+    line-height: 26px;
+    width: 60%;
+
+}
+
+.icloud a {
+    font-family:
+        "Open Sans", sans-serif;
+
+    font-weight:
+        700;
+    Color:
+        rgb(0, 0, 0);
+    font-size:
+        12px;
+    line-height: 26px;
+    background-color: rgb(255, 200, 10);
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin-top: 10px;
+
+}
+
+.icloud h2 {
+
+    font-weight:
+        700;
+    Color:
+        rgb(255, 255, 255);
+    font-size: 32px;
+    line-height: 36px;
+    width: auto;
+    text-align: center;
+}
+
+.icloud .con {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    background-color: rgb(129, 102, 176);
+    border-radius: 50%;
+    align-items: center;
+    justify-items: center;
+    width: 80%;
+}
+.shape{
+    width: auto;
+}
+.pop img{
+    width: 15%;
+}
+.con div.pop {
+    background-color: rgb(139, 114, 182);
+    width: 30%;
+    font-family:
+        "Open Sans", sans-serif;
+
+    font-weight:
+        700;
+    Color:
+        rgb(255, 255, 255);
+    font-size:
+        10px;
+    line-height: 23px;
+    border-radius: 50px;
+    text-align: center;
+    margin-bottom: 10px;
+    margin: 20px;
+    display: flex;
+    justify-content:   space-evenly;
+}
+
+.i-img img {
+    width: 70%;
+    /* margin: 0 50px; */
+
+}
+
+.con div {
+    text-align: center;
+    width: 100%;
+    font-family:
+        Montserrat, sans-serif;
+
+    font-weight:
+        700;
+    Color:
+        rgb(255, 255, 255);
+    font-size:
+        12px;
+    line-height: 20px;
+
+}
+
+/* .i-img img{
+width: 200px;
+} */
+.pop-img {
+    width: 0%;
+}
+
+.games {
+    background-color: rgb(247, 248, 249);
+    grid-area: games;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.g-img {
+    width: 60%;
+    position: relative;
+    right: 20px;
+}
+
+.games h3 {
+    font-weight:
+        400;
+    Color:
+        rgb(51, 51, 51);
+    font-size:
+        22px;
+    line-height: 32px;
+}
+
+.games a {
+    font-family:
+        "Open Sans", sans-serif;
+
+    font-weight:
+        700;
+    Color:
+        rgb(39, 185, 194);
+    font-size:
+        12px;
+    line-height: 26px;
+
+}
+
+.laptop {
+    background-color: rgb(147, 182, 183);
+    grid-area: laptop;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+
+    overflow: hidden;
+
+}
+
+.laptop .b {
+    font-family:
+        "Open Sans", sans-serif;
+
+    font-weight:
+        700;
+    Color:
+        rgb(255, 255, 255);
+    font-size:
+        8px;
+    line-height: 20px;
+    background-color: rgb(250, 104, 79);
+    width: 15%;
+    text-align: center;
+    border-radius: 7px;
+    margin: 10px 0 10px 15px;
+    align-self: flex-start;
+
+}
+
+.laptop h3 {
+    font-weight:
+        700;
+    Color:
+        rgb(255, 255, 255);
+    font-size:
+        22px;
+    line-height: 32px;
+    text-align: center;
+    width: 50%;
+}
+
+.l-img {
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-size: cover;
+    background-position: center center;
+
+}
+
+.l-img img {
+    position: relative;
+    right: 70px;
+    top: 6px;
+
+}
+
+.twitter {
+    background-color: rgb(56, 213, 244);
+    grid-area: twitter;
+display: flex;
+justify-content: center;
+align-items: flex-start;
+overflow: hidden;
+}
+
+.t-img {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(53, 207, 237);
+    border-radius: 50%;
+    width: 270px;
+    height: 270px;
+    position: relative
+;
+bottom: 10px;
+
+}
+
+.t-img h3 {
+    font-weight: 400;
+    Color: rgb(255, 255, 255);
+    font-size: 22px;
+    line-height: 32px;
+    width: 50%;
+    text-align: center;
+}
+
+.t-img img {
+    width: 20%;
+}
+
+.popular {
+    background-color: rgb(247, 248, 249);
+    grid-area: popular;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.popular div {
+    font-family: "Open Sans",
+        sans-serif;
+    font-weight: 700;
+    Color: rgb(255, 255, 255);
+    font-size: 8px;
+    line-height: 20px;
+    background-color: rgb(123, 196, 36);
+    border-radius: 4px;
+    width: 25%;
+    text-align: center;
+}
+
+.popular h3 {
+    font-weight: 400;
+    Color: rgb(51, 51, 51);
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    width: 70%;
+}
+
+.tv {
+    background-color: rgb(44, 44, 44);
+    grid-area: tv;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+overflow: hidden;
+}
+
+.tv-img {
+    width: 35%;
+    position: relative;
+    bottom: 40px;
+}
+
+.tv h3 {
+    font-weight: 400;
+    Color: rgb(255, 255, 255);
+    font-size: 22px;
+    line-height: 32px;
+    width: 29%;
+    position: relative;
+    bottom: 40px;
+}
+@media screen and (max-width:990px) {
+    .layout {
+            display: grid;
+            grid-template-areas:
+                " words words"
+                "mobile mobile"
+                "keyboard games"
+                "old old"
+                "twitter icloud"
+                "laptop icloud"
+                "popular popular"
+                "tv tv"
+
+                ;
+        }
+        .laptop .b{
+            width: 100px;
+        }
+    .popular div{
+        width: 100px;
+        margin: 10px 0 0;
+    }
+}
+@media screen and (max-width:478px){
+    .layout {
+            display: grid;
+            grid-template-areas:
+                " words"
+                "mobile"
+                "keyboard "
+                "games "
+                
+                "old"
+                "twitter "
+                "laptop "
+                "icloud"
+                "popular"
+                "tv"
+            ;
+        }
+        .mobile{
+
+flex-flow: column wrap;        }
+.mobile-content {
+    padding: 0 50px;
+    width: 100%;
+}
+.div-img {
+    width: 55%;
+    position: relative;
+    top: 5px;
+}
+.old {
+flex-flow: column wrap;  
+
+}
+.old .div-1{
+    width: 100%;
+}
+.div-1 h3{
+    width: 100%;
+}
+.div-1 div{
+    left: 0;
+}
+
+.div-1-img img {
+    
+   position: relative;
+  right: 150px;
+}
+.div-2{
+bottom: 0;
+width: 100%;
+
+    padding: 0 15px;
+}
+.div-2 p{
+    width: 90%;
+}
+.tv{
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+}
+.tv-img {
+    width: 55%;
+    position: relative;
+   top: 3px;
+   right: 55px;
+}
+.tv h3{
+    width: 100%;
+    text-align: center;
+}
+}
